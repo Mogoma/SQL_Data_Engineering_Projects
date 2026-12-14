@@ -5,3 +5,6 @@
 
 -- step 2 - load data from csv files into tables
 .read 02_load_schema_dw.sql
+
+-- step 2: Mart - Create flat_mart table
+.read 03_create_flat_mart.sql
